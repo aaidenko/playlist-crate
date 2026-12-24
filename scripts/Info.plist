@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key><string>en</string>
+    <key>CFBundleDisplayName</key><string>Playlist Crate</string>
+    <key>CFBundleExecutable</key><string>PlaylistCrate</string>
+    <key>CFBundleIdentifier</key><string>app.playlistcrate</string>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>CFBundleName</key><string>Playlist Crate</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>0.1.0</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>LSApplicationCategoryType</key><string>public.app-category.music</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>NSDownloadsFolderUsageDescription</key><string>Playlist Crate finds local audio in Downloads when you choose to watch that folder.</string>
+    <key>NSDocumentsFolderUsageDescription</key><string>Playlist Crate reads or exports files in folders you choose.</string>
+    <key>NSRemovableVolumesUsageDescription</key><string>Playlist Crate reads and exports audio on drives you choose.</string>
+</dict>
+</plist>
